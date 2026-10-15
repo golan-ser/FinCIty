@@ -2,8 +2,8 @@ const { buildInternalEmail } = require("../templates/internalEmail");
 const { buildAutoReplyEmail } = require("../templates/autoReplyEmail");
 const { buildCeoNotificationEmail } = require("../templates/ceoNotificationEmail");
 
-async function sendLeadEmails({ mailConfig, lead, submittedAt, sendEmailFn, logFn = () => {} } = {}) {
-    const internalEmail = buildInternalEmail({ lead, submittedAt });
+async function sendLeadEmails({ mailConfig, lead, submittedAt, crm, sendEmailFn, logFn = () => {} } = {}) {
+    const internalEmail = buildInternalEmail({ lead, submittedAt, crm });
     const autoReplyEmail = buildAutoReplyEmail({
         lead,
         replyToEmail: mailConfig.replyTo

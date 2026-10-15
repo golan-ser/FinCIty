@@ -11,7 +11,9 @@
     "MAIL_REPLY_TO_DISPLAY": "שלו | Fincity",
     "MAIL_LOGO_ICON_URL": "https://www.fincity.co.il/finCity-logo_only.png",
     "MAIL_LOGO_TEXT_URL": "https://www.fincity.co.il/finCity-logotext.png",
-    "CORS_ALLOWED_ORIGINS": "https://www.fincity.co.il,https://fincity.co.il"
+    "CORS_ALLOWED_ORIGINS": "https://www.fincity.co.il,https://fincity.co.il",
+    "FCC_LEAD_INTAKE_URL": "https://<fcc-api-host>/api/v1/intake/leads",
+    "FCC_LEAD_INTAKE_TOKEN": "<same value as LEAD_INTAKE_TOKEN on the FCC API>"
   },
   "Host": {
     "CORS": "*",

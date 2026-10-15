@@ -1,5 +1,7 @@
+const { randomUUID } = require("node:crypto");
 const { app } = require("@azure/functions");
 const { normalizeLead, formatTimestamp } = require("../lib/validateLead");
+const { forwardLead } = require("../lib/forwardLead");
 const { parseJsonBody } = require("../lib/parseBody");
 const { getMailConfig, sendEmail } = require("../lib/mail");
 const { sendLeadEmails } = require("../lib/sendLeadEmails");
@@ -44,7 +46,18 @@ app.http("sendLead", {
         }
 
         const { lead } = validation;
-        const submittedAt = formatTimestamp();
+        const now = new Date();
+        const submittedAt = formatTimestamp(now);
+
+        const crm = await forwardLead({
+            lead,
+            submissionId: randomUUID(),
+            submittedAt: now,
+            logFn: (message) => context.log(message)
+        });
+        if (crm.recorded) {
+            context.log(`Lead recorded in CRM. task=${crm.taskDisplayId ?? "none"}`);
+        }
 
         try {
             const mailConfig = getMailConfig();
@@ -53,6 +66,7 @@ app.http("sendLead", {
                 mailConfig,
                 lead,
                 submittedAt,
+                crm,
                 sendEmailFn: sendEmail,
                 logFn: (message) => context.log(message)
             });

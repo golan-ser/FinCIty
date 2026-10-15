@@ -16,10 +16,18 @@ function optionalField(label, value) {
 
 const { getProduct } = require("../lib/products");
 
-function buildInternalEmail({ lead, submittedAt } = {}) {
+function crmLabel(crm) {
+    if (!crm || crm.skipped) return null;
+    if (!crm.recorded) return "לא נקלט במערכת — יש להזין ידנית";
+    return crm.taskDisplayId ? `נקלט במערכת · משימה #${crm.taskDisplayId}` : "נקלט במערכת";
+}
+
+function buildInternalEmail({ lead, submittedAt, crm } = {}) {
     const product = getProduct(lead?.product);
     const subject = `ליד חדש מ־Fincity — ${product.shortLabel} — ${lead.municipality}`;
     const sourceLabel = `דף נחיתה Fincity — ${product.label}`;
+    const crmStatus = crmLabel(crm);
+    const crmColor = crm && !crm.recorded ? "#DC2626" : "#0F172A";
 
     const html = `<!DOCTYPE html>
 <html lang="he" dir="rtl">
@@ -42,6 +50,7 @@ function buildInternalEmail({ lead, submittedAt } = {}) {
                 ${optionalField("טלפון", lead.phone)}
                 <tr><td style="padding:8px 0;color:#64748B;font-weight:700;">תאריך ושעה</td><td style="padding:8px 0;color:#0F172A;">${escapeHtml(submittedAt)}</td></tr>
                 <tr><td style="padding:8px 0;color:#64748B;font-weight:700;">מקור</td><td style="padding:8px 0;color:#0F172A;">${escapeHtml(sourceLabel)}</td></tr>
+                ${crmStatus ? `<tr><td style="padding:8px 0;color:#64748B;font-weight:700;">קליטה במערכת</td><td style="padding:8px 0;color:${crmColor};font-weight:700;">${escapeHtml(crmStatus)}</td></tr>` : ""}
               </table>
             </td>
           </tr>
@@ -64,6 +73,9 @@ function buildInternalEmail({ lead, submittedAt } = {}) {
         `תאריך ושעה: ${submittedAt}`,
         `מקור: ${sourceLabel}`
     ];
+    if (crmStatus) {
+        textLines.push(`קליטה במערכת: ${crmStatus}`);
+    }
 
     return {
         subject,
