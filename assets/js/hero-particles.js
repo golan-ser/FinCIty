@@ -176,13 +176,28 @@
     }
   }
 
+  /* three.min.js (~167 KB) is no longer render-blocking: it is fetched after window load, then the particle field starts. */
+  function loadThree(cb) {
+    if (typeof THREE !== 'undefined') return cb();
+    var s = document.createElement('script');
+    s.src = '/assets/vendor/three.min.js';
+    s.onload = cb;
+    document.head.appendChild(s);
+  }
+  function startParticles() {
+    if (!document.getElementById('hero-particles')) return;
+    var go = function () { setTimeout(function () { loadThree(initParticles); }, 0); };
+    if (document.readyState === 'complete') go();
+    else window.addEventListener('load', go);
+  }
+
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () {
-      initParticles();
+      startParticles();
       initFloatingDocs();
     });
   } else {
-    initParticles();
+    startParticles();
     initFloatingDocs();
   }
 })();

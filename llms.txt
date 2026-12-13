@@ -1,0 +1,28 @@
+# FinCity (פינסיטי)
+
+> FinCity (פינסיטי) מפתחת מערכת לניהול תב״רים לרשויות מקומיות, מבוססת בינה מלאכותית, ומערכת לניהול צי רכב. קהל היעד: גזברים, מנהלי כספים, מנכ״לים ויועצים ברשויות מקומיות בישראל.
+
+תב״ר (תקציב בלתי רגיל) הוא תקציב ייעודי של הרשות המקומית למטרה מוגדרת, כמו פרויקט פיתוח, אירוע או תוכנית לנוער. הוא מתנהל בנפרד מהתקציב הרגיל, וכספיו מיועדים רק לאותה מטרה.
+
+המערכת לניהול תב״רים: סריקת מסמכי תקציב ב-OCR ו-AI, בקרה תקציבית לכל תב״ר, מעקב קולות קוראים ומענקי משרדי ממשלה, התראות לפני שתקציב חוזר למשרד, ועוזר AI בעברית. עובדת בקריאה בלבד, בלי גישה לכסף. כל רשות בסביבה נפרדת, הצפנה בתעבורה ובאחסון על Microsoft Azure, והנתונים לא משמשים לאימון מודלים חיצוניים. פיילוט 2026.
+
+## עמודים
+
+- [ניהול תב״רים](https://www.fincity.co.il/tabarim/): מה המערכת עושה, למי, ואיך מתחילים פיילוט
+- [שאלות נפוצות](https://www.fincity.co.il/faq/): תב״ר בסיכון, דיווח למשרדי ממשלה, AI, אבטחה ופיילוט
+- [ניהול צי רכב](https://www.fincity.co.il/vehicles/): טסטים, ביטוחים, טיפולים, נהגים והתראות
+- [אודות](https://www.fincity.co.il/about/): מי אנחנו והגישה שלנו
+- [צור קשר](https://www.fincity.co.il/contact/): תיאום פגישת אפיון
+
+## אופציונלי
+
+- [מדיניות פרטיות ותנאי שימוש](https://www.fincity.co.il/privacy/)
+- [הצהרת נגישות](https://www.fincity.co.il/accessibility/)
+
+## English summary
+
+FinCity is a Hebrew-language AI platform for Israeli local authorities.
+Main product: capital-budget (Taba"r) management for municipal treasurers: OCR+AI document scanning, budget control, grant tracking, early alerts before budgets return to the funding ministry, and a Hebrew AI assistant.
+A Taba"r (extraordinary budget) is a dedicated municipal budget for a defined purpose, such as a development project, an event or a youth program, managed separately from the regular budget.
+Read-only (no access to money), per-authority data isolation, encryption in transit and at rest on Microsoft Azure. Pilot 2026.
+Also: fleet management for authorities and organizations.

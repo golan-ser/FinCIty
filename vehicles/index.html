@@ -17,20 +17,32 @@
     <meta property="og:title" content="מערכת לניהול צי רכב | FinCity Fleet">
     <meta property="og:description" content="תוכנה לניהול צי רכב וניהול ציי רכב לרשויות וארגונים — טסטים, ביטוחים, טיפולים, נהגים והתראות במקום אחד, עם חיפוש AI בעברית.">
     <meta property="og:url" content="https://www.fincity.co.il/vehicles/">
-    <meta property="og:image" content="https://www.fincity.co.il/finCity-logo.png">
+    <meta property="og:image" content="https://www.fincity.co.il/assets/img/og-fincity-1200x630.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="FinCity (פינסיטי) – התקציב כבר נמצא. מערכת לניהול תב״רים לרשויות מקומיות">
     <meta property="og:locale" content="he_IL">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="מערכת לניהול צי רכב | FinCity Fleet">
+    <meta name="twitter:description" content="תוכנה לניהול צי רכב וניהול ציי רכב לרשויות וארגונים — טסטים, ביטוחים, טיפולים, נהגים והתראות במקום אחד, עם חיפוש AI בעברית.">
+    <meta name="twitter:image" content="https://www.fincity.co.il/assets/img/og-fincity-1200x630.png">
 
     <!-- Fonts (self-hosted) -->
     <link rel="stylesheet" href="/assets/vendor/fonts.css">
 
     <!-- Icons (self-hosted) -->
-    <link rel="stylesheet" href="/assets/vendor/css/fontawesome.min.css">
+    <link rel="stylesheet" href="/assets/vendor/css/fontawesome.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="/assets/vendor/css/fontawesome.min.css"></noscript>
 
     <!-- Tailwind (static build) + Theme -->
     <link rel="stylesheet" href="/assets/css/tailwind.css">
     <link rel="stylesheet" href="/assets/css/theme.css">
+    <link rel="stylesheet" href="/assets/css/shared.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">דלגו לתוכן</a>
 
     <div class="bg-void"></div>
     <div class="bg-aurora"></div>
@@ -42,6 +54,7 @@
             <a href="/" class="flex items-center gap-2 md:gap-3">
                 <img src="/finCity-logo_only.png" alt="לוגו FinCity — מערכת לניהול צי רכב ותקציבים לרשויות ולארגונים" class="h-8 md:h-10 w-auto">
                 <img src="/finCity-logotext.png" alt="FinCity" class="h-6 md:h-8 w-auto brightness-0 invert opacity-90">
+                <span class="brand-he">פינסיטי</span>
             </a>
 
             <div class="hidden lg:flex gap-10 text-sm font-bold text-slate-400">
@@ -49,7 +62,7 @@
                 <a href="#fleet-live" class="hover:text-emerald-300 transition-colors">המערכת</a>
                 <a href="/#security" class="hover:text-emerald-300 transition-colors">אבטחה ופרטיות</a>
                 <a href="/#platform" class="hover:text-emerald-300 transition-colors">הפלטפורמה</a>
-                <a href="/" class="text-cyan-300 hover:text-cyan-200 transition-colors">ניהול תב"רים ←</a>
+                <a href="/" class="text-cyan-300 hover:text-cyan-200 transition-colors">ניהול תב״רים ←</a>
             </div>
 
             <div class="flex items-center gap-2 md:gap-3">
@@ -62,6 +75,8 @@
             </div>
         </div>
     </nav>
+
+    <main id="main">
 
     <!-- ================= HERO ================= -->
     <header id="hero" class="relative min-h-screen flex flex-col justify-center overflow-hidden pt-28 pb-16 px-6">
@@ -202,22 +217,22 @@
                 <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-10 mb-10">
                     <div>
                         <p class="text-[11px] font-bold text-[color:var(--text-dim)] mb-2">רכבים בצי</p>
-                        <p class="kpi-value text-2xl md:text-4xl text-white"><span data-countup="86">0</span></p>
+                        <p class="kpi-value text-2xl md:text-4xl text-white"><span data-countup="86">86</span></p>
                         <div class="kpi-bar-track mt-3"><div class="kpi-bar-fill bg-white/80" data-fill="100"></div></div>
                     </div>
                     <div>
                         <p class="text-[11px] font-bold text-[color:var(--text-dim)] mb-2">כשירים לנסיעה</p>
-                        <p class="kpi-value text-2xl md:text-4xl text-emerald-300"><span data-countup="79">0</span></p>
+                        <p class="kpi-value text-2xl md:text-4xl text-emerald-300"><span data-countup="79">79</span></p>
                         <div class="kpi-bar-track mt-3"><div class="kpi-bar-fill bg-emerald-400" data-fill="92"></div></div>
                     </div>
                     <div>
                         <p class="text-[11px] font-bold text-[color:var(--text-dim)] mb-2">בטיפול / מוסך</p>
-                        <p class="kpi-value text-2xl md:text-4xl text-amber-300"><span data-countup="4">0</span></p>
+                        <p class="kpi-value text-2xl md:text-4xl text-amber-300"><span data-countup="4">4</span></p>
                         <div class="kpi-bar-track mt-3"><div class="kpi-bar-fill bg-amber-400" data-fill="18"></div></div>
                     </div>
                     <div>
                         <p class="text-[11px] font-bold text-[color:var(--text-dim)] mb-2">התראות פתוחות</p>
-                        <p class="kpi-value text-2xl md:text-4xl text-rose-400"><span data-countup="7">0</span></p>
+                        <p class="kpi-value text-2xl md:text-4xl text-rose-400"><span data-countup="7">7</span></p>
                         <div class="kpi-bar-track mt-3"><div class="kpi-bar-fill bg-rose-400" data-fill="28"></div></div>
                     </div>
                 </div>
@@ -275,10 +290,10 @@
         <div class="max-w-7xl mx-auto glass rounded-3xl px-6 md:px-10 py-10 md:py-12 flex flex-col md:flex-row items-center justify-between gap-6 reveal">
             <div class="text-center md:text-right">
                 <h3 class="text-xl md:text-2xl font-black text-white mb-2">חלק מפלטפורמת FinCity</h3>
-                <p class="text-[color:var(--text-mid)] text-sm md:text-base">אותה שכבת AI מנהלת גם את תקציבי הפיתוח של הרשות — ניהול תב"רים חכם עם OCR והתראות תקציב.</p>
+                <p class="text-[color:var(--text-mid)] text-sm md:text-base">אותה שכבת AI מנהלת גם את תקציבי הפיתוח של הרשות — ניהול תב״רים חכם עם OCR והתראות תקציב.</p>
             </div>
             <a href="/" class="btn-glow btn-primary inline-flex items-center justify-center px-8 py-4 rounded-2xl text-base font-black shrink-0">
-                לניהול תב"רים <i class="fas fa-arrow-left mr-2 text-sm"></i>
+                לניהול תב״רים <i class="fas fa-arrow-left mr-2 text-sm"></i>
             </a>
         </div>
     </section>
@@ -406,18 +421,33 @@
 
             <form id="leadForm" data-product="vehicles" class="max-w-xl mx-auto text-right space-y-3 reveal" style="transition-delay:.2s" novalidate>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <input id="leadFullName" type="text" name="fullName" required autocomplete="name" placeholder="שם מלא *"
+                    <div class="lead-field">
+                        <label class="lead-lbl" for="leadFullName">שם מלא *</label>
+                        <input id="leadFullName" type="text" name="fullName" required autocomplete="name" placeholder="שם מלא *"
                         class="field-dark w-full px-6 md:px-8 py-4 md:py-5 rounded-2xl text-base md:text-lg font-medium">
-                    <input id="leadEmail" type="email" name="email" required autocomplete="email" placeholder="דוא״ל *"
+                    </div>
+                    <div class="lead-field">
+                        <label class="lead-lbl" for="leadEmail">דוא״ל *</label>
+                        <input id="leadEmail" type="email" name="email" required autocomplete="email" placeholder="דוא״ל *"
                         class="field-dark w-full px-6 md:px-8 py-4 md:py-5 rounded-2xl text-base md:text-lg font-medium">
+                    </div>
                 </div>
-                <input id="leadMunicipality" type="text" name="municipality" required autocomplete="organization" placeholder="שם הארגון / הרשות *"
+                <div class="lead-field">
+                        <label class="lead-lbl" for="leadMunicipality">שם הארגון / הרשות *</label>
+                        <input id="leadMunicipality" type="text" name="municipality" required autocomplete="organization" placeholder="שם הארגון / הרשות *"
                     class="field-dark w-full px-6 md:px-8 py-4 md:py-5 rounded-2xl text-base md:text-lg font-medium">
+                    </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <input id="leadRole" type="text" name="role" autocomplete="organization-title" placeholder="תפקיד (אופציונלי)"
+                    <div class="lead-field">
+                        <label class="lead-lbl" for="leadRole">תפקיד (אופציונלי)</label>
+                        <input id="leadRole" type="text" name="role" autocomplete="organization-title" placeholder="תפקיד (אופציונלי)"
                         class="field-dark w-full px-6 md:px-8 py-4 md:py-5 rounded-2xl text-base md:text-lg font-medium">
-                    <input id="leadPhone" type="tel" name="phone" autocomplete="tel" placeholder="טלפון (אופציונלי)"
+                    </div>
+                    <div class="lead-field">
+                        <label class="lead-lbl" for="leadPhone">טלפון (אופציונלי)</label>
+                        <input id="leadPhone" type="tel" name="phone" autocomplete="tel" placeholder="טלפון (אופציונלי)"
                         class="field-dark w-full px-6 md:px-8 py-4 md:py-5 rounded-2xl text-base md:text-lg font-medium">
+                    </div>
                 </div>
                 <button id="submitBtn" type="submit"
                     class="btn-glow w-full px-8 md:px-10 py-4 md:py-5 rounded-2xl text-lg md:text-xl font-black disabled:opacity-60 disabled:cursor-not-allowed"
@@ -427,24 +457,26 @@
             </form>
 
             <p id="formMessage" class="mt-6 text-sm md:text-base font-bold hidden whitespace-pre-line max-w-xl mx-auto leading-relaxed"></p>
-            <p class="mt-5 text-[11px] md:text-xs text-[color:var(--text-dim)] font-medium">הפרטים שתשאירו משמשים ליצירת קשר בלבד.</p>
+            <p class="mt-5 text-[11px] md:text-xs text-[color:var(--text-dim)] font-medium">השדות המסומנים בכוכבית הם שדות חובה. מסירת המידע נעשית מרצון ואינה חובה על פי דין. ללא מסירת הפרטים המסומנים כשדות חובה, לא ניתן יהיה לטפל בפנייה. המידע משמש לצורך טיפול בפניות, יצירת קשר, תיאום פגישות והדגמות. מידע עשוי להיות מועבר לספקי תשתית, אחסון ודוא״ל, ככל שנדרש. ניתן לעיין במידע אישי ולבקש את תיקונו או מחיקתו בהתאם להוראות הדין. לפניות בנושא פרטיות: <a href="mailto:info@fincity.co.il" dir="ltr">info@fincity.co.il</a>. פרטים נוספים ב<a href="/privacy/#privacy" style="text-decoration:underline;text-underline-offset:3px;color:#7dd3fc">מדיניות הפרטיות</a>.</p>
         </div>
     </section>
 
+    </main>
+
     <!-- ================= FOOTER ================= -->
-    <footer class="py-12 px-6 border-t border-[color:var(--border-soft)]">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-            <a href="/" class="flex items-center gap-3">
-                <img src="/finCity-logo_only.png" alt="לוגו FinCity — מערכת לניהול צי רכב ותקציבים לרשויות ולארגונים" class="h-8 w-auto">
-                <img src="/finCity-logotext.png" alt="FinCity" class="h-6 w-auto brightness-0 invert opacity-80">
-            </a>
-            <p class="text-[color:var(--text-dim)] font-bold text-[8px] md:text-[10px] uppercase tracking-widest text-center">© 2026 FinCity · Municipal FinTech Solutions</p>
-            <div class="flex gap-6 text-[color:var(--text-dim)]">
-                <a href="https://app.fincity.co.il/Vehicles" class="hover:text-emerald-300 transition-colors font-bold text-xs">כניסה למערכת</a>
-                <a href="/" class="hover:text-cyan-300 transition-colors font-bold text-xs">ניהול תב"רים</a>
-                <a href="#" class="hover:text-cyan-300 transition-colors font-bold text-xs">פרטיות</a>
-            </div>
+    <footer class="fx fx-c">
+      <div class="fx-row">
+        <div class="fx-brand">
+          <p class="fx-name" dir="ltr">FinCity</p>
+          <p class="fx-tag" dir="ltr">Building Smarter Municipalities</p>
+          <p class="fx-desc">פתרונות טכנולוגיים לניהול מוניציפלי מתקדם</p>
         </div>
+        <div class="fx-side">
+          <p class="fx-mail"><a href="mailto:info@fincity.co.il" dir="ltr">info@fincity.co.il</a></p>
+          <nav class="fx-links" aria-label="קישורים משפטיים"><a href="/privacy/#privacy">מדיניות פרטיות</a><span class="fx-sep" aria-hidden="true">|</span><a href="/privacy/#terms">תנאי שימוש</a><span class="fx-sep" aria-hidden="true">|</span><a href="/accessibility/">הצהרת נגישות</a></nav>
+        </div>
+      </div>
+      <p class="fx-copy">© FinCity 2026. כל הזכויות שמורות.</p>
     </footer>
 
     <!-- ================= STRUCTURED DATA ================= -->
@@ -516,9 +548,8 @@
     </script>
 
     <!-- ================= SCRIPTS ================= -->
-    <script src="/assets/vendor/three.min.js"></script>
-    <script src="/assets/vendor/gsap.min.js"></script>
-    <script src="/assets/vendor/ScrollTrigger.min.js"></script>
+    <script src="/assets/vendor/gsap.min.js" defer></script>
+    <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 
     <script src="/assets/js/hero-particles.js" defer></script>
     <script src="/assets/js/main.js" defer></script>
