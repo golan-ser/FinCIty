@@ -44,20 +44,23 @@
     if (document.getElementById('fc-cookie-banner')) return;
     var css = document.createElement('style');
     css.textContent =
-      '#fc-cookie-banner{position:fixed;inset-inline:12px;bottom:12px;z-index:1000;max-width:880px;margin-inline:auto;direction:rtl;text-align:right;' +
-      "font-family:'Heebo',sans-serif;color:#eef4ff;background:linear-gradient(160deg,rgba(20,42,74,.96),rgba(10,25,47,.96));" +
-      'border:1px solid rgba(125,178,255,.18);border-radius:16px;box-shadow:0 20px 50px -20px rgba(0,0,0,.7);' +
-      'padding:14px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}' +
-      '#fc-cookie-banner p{margin:0;flex:1 1 320px;font-size:14px;line-height:1.6;color:#a9bbdb}' +
+      '#fc-cookie-banner{position:fixed;inset-inline:12px;bottom:12px;z-index:1000;width:max-content;max-width:calc(100% - 24px);margin-inline:auto;direction:rtl;text-align:right;' +
+      "font-family:'Heebo',sans-serif;color:#eef4ff;background:rgba(13,30,54,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);" +
+      'border:1px solid rgba(125,178,255,.16);border-radius:999px;box-shadow:0 6px 20px -10px rgba(0,0,0,.55);' +
+      'padding:7px 8px 7px 8px;padding-inline-start:18px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}' +
+      '#fc-cookie-banner p{margin:0;flex:0 1 auto;font-size:13px;line-height:1.4;color:#b8c7e0;white-space:nowrap}' +
       '#fc-cookie-banner a{color:#7dd3fc;text-decoration:underline;text-underline-offset:3px}' +
-      '#fc-cookie-banner .fc-cookie-actions{display:flex;gap:8px;flex:0 0 auto}' +
-      '#fc-cookie-banner button{font:inherit;font-size:14px;font-weight:800;cursor:pointer;border-radius:12px;padding:9px 18px;min-height:40px;transition:border-color .2s,background .2s}' +
-      '#fc-cookie-banner .fc-cookie-accept{background:linear-gradient(90deg,#0ea5e9,#22d3ee);color:#031425;border:1px solid transparent}' +
-      '#fc-cookie-banner .fc-cookie-decline{background:rgba(148,178,219,.06);color:#eef4ff;border:1px solid rgba(125,178,255,.2)}' +
-      '#fc-cookie-banner .fc-cookie-decline:hover{border-color:rgba(56,189,248,.35)}' +
-      '#fc-cookie-banner button:focus-visible,#fc-cookie-banner a:focus-visible{outline:3px solid #7dd3fc;outline-offset:2px}' +
-      '@media (max-width:560px){#fc-cookie-banner{inset-inline:8px;bottom:8px;padding:12px 14px;gap:10px}' +
-      '#fc-cookie-banner p{flex-basis:100%;font-size:13px}#fc-cookie-banner .fc-cookie-actions{width:100%}#fc-cookie-banner button{flex:1 1 0}}';
+      '#fc-cookie-banner .fc-cookie-actions{display:flex;align-items:center;gap:4px;flex:0 0 auto}' +
+      '#fc-cookie-banner button{font:inherit;font-size:13px;font-weight:700;cursor:pointer;border-radius:999px;padding:5px 14px;min-height:30px;line-height:1.3;transition:border-color .2s,background .2s,color .2s}' +
+      '#fc-cookie-banner .fc-cookie-accept{background:rgba(56,189,248,.9);color:#031425;border:1px solid transparent}' +
+      '#fc-cookie-banner .fc-cookie-accept:hover{background:#7dd3fc}' +
+      '#fc-cookie-banner .fc-cookie-decline{background:transparent;color:#a9bbdb;border:1px solid transparent;font-weight:600}' +
+      '#fc-cookie-banner .fc-cookie-decline:hover{color:#eef4ff;background:rgba(148,178,219,.08)}' +
+      '#fc-cookie-banner button:focus-visible,#fc-cookie-banner a:focus-visible{outline:2px solid #7dd3fc;outline-offset:2px}' +
+      '@media (max-width:560px){#fc-cookie-banner{inset-inline:8px;bottom:8px;width:auto;max-width:none;border-radius:14px;padding:6px 8px;padding-inline-start:12px;gap:6px}' +
+      '#fc-cookie-banner p{flex:1 1 auto;font-size:12px;line-height:1.35;white-space:normal}' +
+      '#fc-cookie-banner button{font-size:12px;padding:4px 10px;min-height:28px}}' +
+      '@media (max-width:360px){#fc-cookie-banner{flex-wrap:wrap;row-gap:4px}#fc-cookie-banner p{flex-basis:100%}}';
     document.head.appendChild(css);
 
     var b = document.createElement('div');
